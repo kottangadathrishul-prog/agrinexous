@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+server/data/db.json
+server/data/integrations.json
+*.zip
